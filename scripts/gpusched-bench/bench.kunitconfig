@@ -1,12 +1,3 @@
-# KUnit config for timing the DRM scheduler quality suites under QEMU.
-#
-# Deliberately no PROVE_LOCKING / LOCKDEP / DEBUG_OBJECTS / DEBUG_SPINLOCK /
-# DEBUG_LIST: they add overhead to exactly the code being measured. Use
-# drivers/gpu/drm/scheduler/.kunitconfig (UML, lockdep) for correctness runs.
-#
-# The x86_64 build enables PRINTK_TIME regardless, so every log line starts
-# with "[    1.234567] ". Strip it before line-anchored parsing:
-#   sed -E 's/^\[ *[0-9]+\.[0-9]+\] //' LOG
 CONFIG_KUNIT=y
 CONFIG_DRM=y
 CONFIG_DRM_SCHED=y

@@ -197,3 +197,5 @@ sphinx_*/
 
 # MODIFIED: added by Zac Tawfick
 results/*
+scripts/gpusched-bench/paper_figures.py
+scripts/gpusched-bench/plot_bench.py
