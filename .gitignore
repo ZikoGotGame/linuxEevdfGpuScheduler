@@ -194,3 +194,8 @@ sphinx_*/
 
 # bc language scripts (not LLVM bitcode)
 !kernel/time/timeconst.bc
+
+# MODIFIED: added by Zac Tawfick
+results/*
+scripts/gpusched-bench/paper_figures.py
+scripts/gpusched-bench/plot_bench.py
